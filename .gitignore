@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+chatpdf_env/
+chatpdf_llama/
+venv/
+.env/
+
+# Local models and uploads
+models/
+uploads/
+
+# VS Code
+.vscode/
+Python-3.10.13.tar.xz
+pdf sample/
+screenshot/
+test_model.py
+~$at_with_PDF_Project_Guide.docx
