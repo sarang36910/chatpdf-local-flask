@@ -106,8 +106,4 @@ Sarang P
 
 Role: Data Scientist / Data Analyst
 
-Portfolio: [Your Portfolio Link]
-
-LinkedIn: [Your LinkedIn Link]
-
 Document Version: 1.0 | Last Updated: December 25, 2025
